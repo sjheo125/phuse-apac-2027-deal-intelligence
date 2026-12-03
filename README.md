@@ -1,24 +1,43 @@
 # PHUSE APAC Connect 2027 — Biohealthcare Deal Intelligence Dashboard
 
-Interactive **9-tab** companion dashboard for the PHUSE APAC Connect 2027 poster presentation:
+[Open the interactive dashboard](https://sjheo125.github.io/phuse-apac-2027-deal-intelligence/)
 
-> **Five-Year Real-World Market Signal Analysis for Biohealthcare Deal Intelligence**  
-> **Presenter:** SuJin Heo, PhD (C&R Research)  
-> **Event:** PHUSE APAC Connect 2027 (28–30 January 2027, Bengaluru, India)  
-> **Live Interactive Dashboard:** https://sjheo125.github.io/phuse-apac-2027-deal-intelligence/  
-> **Data Source:** Consolidated Read-Only Master Workbook (`2026-12-02`, SHA-256 `63e7bf52…aa6e`, Primary `N=947`, M&A separate `N=336`)
+Companion to **Five-Year Real-World Market Signal Analysis for Biohealthcare Deal Intelligence**, presented by SuJin Heo, PhD, C&R Research, at PHUSE APAC Connect 2027.
 
-## Dashboard Modules (9 Tabs)
-1. **Market Cycle & Activity Trends (2021–2025):** Monthly deal counts, Negative Binomial GLM overdispersion modeling across the `2022-02` source transition (`Fierce/BioSpectator → KDDF`), rising median upfronts (`$28.8M → $45.0M`, peaking `$48.0M` in 2024), and strictly separated Upfront (`31.3%`, `$30.8B`) / Initial (`54.6%`) / Total (`30.8%`, `$282.1B`) / M&A (`n=336`) financial axes.
-2. **Buyer Concentration, Deal Network & RFM:** Standardized parent-group normalization (`1,041` entities, `934` directed links), CR5 concentration rise (`16.1% → 25.9%`), 25 Sustained Power Acquirers (`44.8%` of deals, `$80M` vs. `$16M` median upfront), and platform seller hubs.
-3. **Evidence Maturity & Valuation Drivers:** Non-circular Decision Tree (`n=818`, `100/100` bootstrap stage split), Log-link Gamma GLM (`n=293`, buyer-clustered SE), log-OLS / Median Quantile sensitivities, and disclosure selection-bias diagnostics.
-4. **APAC Signals & "Definitions Matter":** Three-tier transparent location rules (Tier 1 Strict Origin Floor `≥3.0%` [11/100 proof] → Tier 2 Mapped Seller HQ `14.0%` [`102/727`, peaking `31.6%` in 2024, KDDF `OR=1.66/yr, p<.0001`] → Tier 3 Broad Link `20.8%`), cross-border flow matrix (zero geographic maps), and Korea-linked breakdown (`102` deals, `60` outbound).
-5. **Technology Clusters & Modality Diffusion:** 12-modality × 8-TA landscape and Bass adoption diffusion diagnostics (ADC `60` buyers `q/p=4.26`, Bispecific/TCE KDDF `q/p=6.94`, RNA, Cell/Gene).
-6. **Data Quality Audit & Interactive Deal Explorer:** Primary filing date verification (`97.3%`), verified clinical stage (`81.0%`; wide `96.8%`), mapped Seller HQ (`76.8%`), external benchmarks (NRDD, Tang 2025), AI blind re-audit (`n=64`), and searchable 947-deal explorer with primary source links.
-7. **Pre-Locked NRDD 2026 Forecast Showcase:** SHA-256 pre-locked forecast (`18 Oct 2026`; zero 2026 hold-out leakage) awaiting live scoring upon January 2027 NRDD publication.
-8. **Advanced Network, Non-Circular Archetypes & IPW Correction:** Bipartite Louvain technology competition camps (`Q=0.122, p=0.003`), 70 two-sided brokers & regional HITS hub evolution (China* `4.5%→11.3%`, Korea `0.1%→7.0%`), `k=3` buyer personas (`J=0.758`), large-sample non-circular MCA–K-Means archetypes (`n=631`, zero financial inputs, `Mean J=0.856, Min J=0.796`, upfront ratio `p=0.0037`), and Two-Stage IPW selection-corrected Gamma GLM (`Stage 1 AUC=0.769`, `ESS=187.0/293`).
-9. **Strategic Non-Disclosure, Corporate Disclosure DNA & Opacity Mechanics (NEW):** Separates confirmed strategic non-disclosure (`561/947`) from unreviewed blanks (`n=86`), quantifies 6 financial disclosure regimes (`43.3%` of financial deals obscure pure upfront via `22.1%` Biobucks-Only or `21.2%` Bundled Initial), demonstrates Corporate Disclosure DNA heterogeneity across Top-15 pharma buyers (`χ²=37.46, p=0.0006`), and proves commercial-term secrecy bundling (`OR 4.2–7.3`) vs. complete independence of stealth targets (`n=52`, `OR 0.93–1.00, p=1.00`).
+The 2021–2025 study separates **1,023 drug-rights deals** from **365 whole-company M&A deals**. Disclosed standalone upfronts total **$33.8B** (347 deals); disclosed potential package values total **$305.2B** (345 deals). These financial axes are reported separately.
 
-## Governance & Neutral Location Method Note (Appendix G)
-- **Read-Only Single-Workbook Master & Zero Leakage:** Underlying source workbooks and the 2026 hold-out validation dataset are strictly isolated and excluded from this public dashboard repository.
-- **Location Nomenclature:** Asset origin = location of the originating R&D organization; company HQ = principal office reported at announcement (supplemented by consolidated `Company master` sheet for wide-layer sensitivity). Hong Kong SAR and Macao SAR are included in China; all other Asia-Pacific locations are grouped as Other Asia-Pacific. Groupings are for analytical purposes only; no geographic maps are used.
+## Nine dashboard tabs
+
+1. Market cycle, annual disclosure rates, and monthly count sensitivity.
+2. Buyer concentration, parent-level deal networks, and repeat-buyer profiles.
+3. Clinical stage, upfront valuation, contract-structure classification, and selection-bias checks.
+4. APAC signals with explicit origin, headquarters, and broad-link denominators; China includes Hong Kong SAR and Macao SAR.
+5. Modality frequency and exploratory adoption diffusion.
+6. Sample quality audit and the searchable 1,023-deal explorer with source links.
+7. Pre-locked 2026 forecast targets; the future validation cohort remains isolated.
+8. Three buyer technology groups, separate exploratory buyer behavioral personas, four non-price deal clusters, and IPW sensitivities.
+9. Financial disclosure patterns, buyer reporting differences, and exploratory follow-up.
+
+## Alignment with the final poster
+
+- ADC/BsAb upfront association: +107% in the main IPW model, attenuating to +41%–+43% when the $4B bundle or upfronts of at least $1B are excluded (p=.051–.070).
+- Matched median model: +82% for Phase 3/Marketed and +61% for Phase 1–2 relative to preclinical; direct contrast p=.64.
+- Financial denominators: 582/1,023 omit at least one key field; 198/937 reviewed deals disclose no monetary values; 303/739 financially disclosed deals have no separable standalone upfront.
+- Four-cluster comparison: disclosed-total sample n=244, mega-deal comparison p=.80856; ratio sample n=112, omnibus p=.00147. Chart labels show overall/upfront/ratio sample sizes, including the preclinical-platform ratio sample n=5.
+- Exploratory follow-up: baseline Phase 2–3 sample n=97, 19 approvals, and 16 competing events; sHR=.31, 95% CI .11–.82, p=.019. This is an association, not a causal approval-probability reduction.
+- Public display labels use neutral descriptions of disclosure status. Market-cycle chart legends omit structure-rule codes; disclosure model names omit internal model codes. The poster identifier is excluded from the dashboard header.
+
+## Data and interpretation
+
+The dashboard is generated from the existing saved 2021–2025 analysis results. The source workbook, individual trade adjudications, and statistical estimates are not changed by display synchronization. The 2026 hold-out dataset is not published. Observed associations depend on the study's disclosure, source-coverage, selection-model, and follow-up definitions.
+
+## Abbreviations
+
+ADC: antibody–drug conjugate; AI: artificial intelligence; APAC: Asia-Pacific; BsAb: bispecific antibody; CI: confidence interval; HQ: headquarters; IPW: inverse probability weighting; M&A: mergers and acquisitions; SAR: special administrative region; sHR: subdistribution hazard ratio; B/M in dollar amounts: billion/million US dollars; n: analysis sample size. PHUSE is the event and professional-community name.
+
+## Sources
+
+- Final English and Korean PHUSE APAC Connect 2027 poster PDFs generated on 3 December 2026, and their existing saved 2021–2025 analysis tables.
+- Public deal sources: Korea Drug Development Fund monthly archives, Fierce, KoreaBIO, company press releases, SEC EDGAR, DART, and HKEX filings. Individual links are available in the dashboard explorer.
+- External context: Giglio and Micklus, *Nature Reviews Drug Discovery* (2026); EY *Firepower M&A Report 2026*; J.P. Morgan *Q4 2025 Biopharma Licensing and Venture Report*; Tang, *Nature Reviews Drug Discovery* (2025); Huang, *Nature Biotechnology* (2023); Powell and colleagues, *American Journal of Sociology* (2005).
+- Statistical interpretation: Austin and Fine, *Statistics in Medicine* (2017), and the R `survival` Fine–Gray/Cox implementation documentation. The independent calculation check confirms implementation under the study's specified inputs and event definitions.
