@@ -4,7 +4,7 @@
 
 Companion to **Five-Year Real-World Market Signal Analysis for Biohealthcare Deal Intelligence**, presented by SuJin Heo, PhD, C&R Research, at PHUSE APAC Connect 2027.
 
-The 2021–2025 study separates **1,193 drug-rights deals** from **382 whole-company M&A deals** (1,575 deals total). Disclosed standalone upfronts total **$36.8B** (405 deals; median $35.0M); disclosed potential package values total **$349.6B** (428 deals). These financial axes are reported separately.
+The 2021–2025 study separates **1,255 drug-rights deals** from **401 whole-company M&A deals** (1,656 deals total). Disclosed standalone upfronts total **$37.6B** (421 deals; median $31.0M); disclosed potential package values total **$363.6B** (455 deals). These financial axes are reported separately.
 
 ## Ten dashboard tabs
 
@@ -13,18 +13,18 @@ The 2021–2025 study separates **1,193 drug-rights deals** from **382 whole-com
 3. Clinical stage, upfront valuation, contract-structure classification tree, and selection-bias checks.
 4. APAC signals with explicit origin, headquarters, and broad-link denominators; China includes Hong Kong SAR and Macao SAR.
 5. Modality frequency and exploratory adoption diffusion.
-6. Three buyer technology groups, separate exploratory buyer behavioral personas, four non-price deal clusters, and IPW sensitivities.
+6. Three buyer technology groups, separate exploratory buyer behavioral personas, six non-price deal clusters, and IPW sensitivities.
 7. Financial disclosure patterns, buyer reporting differences, and exploratory follow-up.
-8. Separate whole-company M&A analysis (N=382 buyouts, $658.9B disclosed), 4-stage breakdown vs. licensing, and Top-16 Buy vs. Partner matrix.
-9. Audit benchmarks and the searchable 1,193-deal explorer with Deal ID prefix guide and primary filing links.
+8. Separate whole-company M&A analysis (N=401 buyouts, $661.9B disclosed), 4-stage breakdown vs. licensing, and Top-16 Buy vs. Partner matrix.
+9. Audit benchmarks and the searchable 1,255-deal explorer with Deal ID prefix guide and primary filing links.
 10. Pre-locked 2026 forecast targets (volume and % change vs. 2025); the future validation cohort remains strictly isolated.
 
 ## Alignment with the final poster
 
-- ADC/BsAb upfront association: +111% in the main IPW model (n=400, p=.013), attenuating to +42%–+43% when the $4B bundle or upfronts of at least $1B are excluded (p=.063–.083).
-- Matched median model: +37% for Phase 3/Marketed and +21% for Phase 1–2 relative to preclinical; direct contrast p=.60.
-- Financial denominators: 745/1,193 (62.4%) omit at least one key field; 287/1,180 (24.3%) reviewed deals disclose no monetary values; 372/893 (41.7%) financially disclosed deals have no separable standalone upfront.
-- Four-cluster comparison (n=740, J=0.90): disclosed-total sample n=269, mega-deal comparison p=.892; ratio sample n=121, omnibus p=.00021 (Late Exclusive 11.3% vs. Preclinical Exclusive 4.6%, Holm p=.0015). Chart labels show overall/upfront/ratio sample sizes, including the preclinical-platform ratio sample n=8.
+- ADC/BsAb upfront association: +120% in the main IPW model (n=416, p=.009), attenuating to +43%–+45% when the $4B bundle or upfronts of at least $1B are excluded (p=.054–.077).
+- Matched median model: +43% for Phase 3/Marketed and +21% for Phase 1–2 relative to preclinical; direct contrast p=.44.
+- Financial denominators: 784/1,255 (62.5%) omit at least one key field; 313/1,242 (25.2%) reviewed deals disclose no monetary values; 381/929 (41.0%) financially disclosed deals have no separable standalone upfront.
+- Six-cluster comparison (n=750, J=0.90): disclosed-total sample n=274, mega-deal comparison p=.113; ratio sample n=123, omnibus p=.00040 (Late Exclusive 11.5% vs. Preclinical mAb 4.7%, Holm p=.0410; vs. Preclinical Platform 2.6%, Holm p=.0017). Chart labels show overall/upfront/ratio sample sizes, including the preclinical-platform ratio sample n=9.
 - Exploratory follow-up: baseline Phase 2–3 sample n=97, 19 approvals, and 16 competing events; sHR=.31, 95% CI .11–.82, p=.019. This is an association, not a causal approval-probability reduction.
 - Public display labels use neutral descriptions of disclosure status. Market-cycle chart legends omit structure-rule codes; disclosure model names omit internal model codes. The poster identifier is excluded from the dashboard header.
 
@@ -38,7 +38,7 @@ ADC: antibody–drug conjugate; AI: artificial intelligence; APAC: Asia-Pacific;
 
 ## Sources
 
-- Final English and Korean PHUSE APAC Connect 2027 poster PDFs generated on 12 December 2026 (Scenario A full consolidation, N=1,193 drug-rights + N=382 M&A), and their saved 2021–2025 analysis tables.
+- Final English and Korean PHUSE APAC Connect 2027 poster PDFs generated on 12 December 2026 (Scenario B Wave 1 consolidation, N=1,255 drug-rights + N=401 M&A), and their saved 2021–2025 analysis tables.
 - Public deal sources: Korea Drug Development Fund monthly archives, Fierce, KoreaBIO, company press releases, SEC EDGAR, DART, HKEX, ASX, and EU filings. Individual links are available in the dashboard explorer.
 - External context: Giglio and Micklus, *Nature Reviews Drug Discovery* (2026); EY *Firepower M&A Report 2026*; J.P. Morgan *Q4 2025 Biopharma Licensing and Venture Report*; Tang, *Nature Reviews Drug Discovery* (2025); Huang, *Nature Biotechnology* (2023); Powell and colleagues, *American Journal of Sociology* (2005).
 - Statistical interpretation: Austin and Fine, *Statistics in Medicine* (2017), and the R `survival` Fine–Gray/Cox implementation documentation. The independent calculation check confirms implementation under the study's specified inputs and event definitions.
