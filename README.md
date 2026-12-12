@@ -6,17 +6,18 @@ Companion to **Five-Year Real-World Market Signal Analysis for Biohealthcare Dea
 
 The 2021–2025 study separates **1,023 drug-rights deals** from **365 whole-company M&A deals**. Disclosed standalone upfronts total **$33.8B** (347 deals); disclosed potential package values total **$305.2B** (345 deals). These financial axes are reported separately.
 
-## Nine dashboard tabs
+## Ten dashboard tabs
 
 1. Market cycle, annual disclosure rates, and monthly count sensitivity.
 2. Buyer concentration, parent-level deal networks, and repeat-buyer profiles.
-3. Clinical stage, upfront valuation, contract-structure classification, and selection-bias checks.
+3. Clinical stage, upfront valuation, contract-structure classification tree, and selection-bias checks.
 4. APAC signals with explicit origin, headquarters, and broad-link denominators; China includes Hong Kong SAR and Macao SAR.
 5. Modality frequency and exploratory adoption diffusion.
-6. Sample quality audit and the searchable 1,023-deal explorer with source links.
-7. Pre-locked 2026 forecast targets; the future validation cohort remains isolated.
-8. Three buyer technology groups, separate exploratory buyer behavioral personas, four non-price deal clusters, and IPW sensitivities.
-9. Financial disclosure patterns, buyer reporting differences, and exploratory follow-up.
+6. Three buyer technology groups, separate exploratory buyer behavioral personas, four non-price deal clusters, and IPW sensitivities.
+7. Financial disclosure patterns, buyer reporting differences, and exploratory follow-up.
+8. Separate whole-company M&A analysis (N=365 buyouts, $656.1B disclosed), 4-stage breakdown vs. licensing, and Top-16 Buy vs. Partner matrix.
+9. Audit benchmarks and the searchable 1,023-deal explorer with Deal ID prefix guide and primary filing links.
+10. Pre-locked 2026 forecast targets (volume and % change vs. 2025); the future validation cohort remains strictly isolated.
 
 ## Alignment with the final poster
 
