@@ -4,29 +4,28 @@
 
 Companion to **Five-Year Real-World Market Signal Analysis for Biohealthcare Deal Intelligence**, presented by SuJin Heo, PhD, C&R Research, at PHUSE APAC Connect 2027.
 
-The 2021–2025 study separates **1,255 drug-rights deals** from **401 whole-company M&A deals** (1,656 deals total). Disclosed standalone upfronts total **$37.6B** (421 deals; median $31.0M); disclosed potential package values total **$363.6B** (455 deals). These financial axes are reported separately.
+The 2021–2025 study separates **1,416 drug-rights deals** from **423 whole-company M&A deals** (1,839 deals total). Disclosed standalone upfronts total **$37.8B** (452 deals; median $30.0M); disclosed potential package values total **$373.1B** (491 deals). These financial axes are reported separately.
 
 ## Ten dashboard tabs
 
 1. Market cycle, annual disclosure rates, and monthly count sensitivity.
 2. Buyer concentration, parent-level deal networks, and repeat-buyer profiles.
-3. Clinical stage, upfront valuation, contract-structure classification tree, and selection-bias checks.
+3. Clinical stage, upfront valuation, regulatory pathway & territory asymmetry (3B, incl. S0–S4 & Task 4 PoC), contract-structure tree, and selection-bias checks.
 4. APAC signals with explicit origin, headquarters, and broad-link denominators; China includes Hong Kong SAR and Macao SAR.
 5. Modality frequency and exploratory adoption diffusion.
-6. Three buyer technology groups, separate exploratory buyer behavioral personas, six non-price deal clusters, and IPW sensitivities.
-7. Financial disclosure patterns, buyer reporting differences, and exploratory follow-up.
-8. Separate whole-company M&A analysis (N=401 buyouts, $661.9B disclosed), 4-stage breakdown vs. licensing, and Top-16 Buy vs. Partner matrix.
-9. Audit benchmarks and the searchable 1,255-deal explorer with Deal ID prefix guide and primary filing links.
+6. Three buyer technology groups (n=46), separate exploratory buyer behavioral personas, four non-price deal clusters (n=792, J=0.894), and IPW sensitivities.
+7. Financial disclosure patterns, buyer reporting differences, and expanded longitudinal follow-up (n=385).
+8. Separate whole-company M&A analysis (N=423 buyouts, $662.0B disclosed), 4-stage breakdown vs. licensing (n=143 stage-reported), channel-stratified medians, and Top-16 Buy vs. Partner matrix.
+9. Audit benchmarks and the searchable 1,416-deal explorer with Deal ID prefix guide (incl. `CDH-*` DART/HKEX filings) and primary filing links.
 10. Pre-locked 2026 forecast targets (volume and % change vs. 2025); the future validation cohort remains strictly isolated.
 
 ## Alignment with the final poster
 
-- ADC/BsAb upfront association: +120% in the main IPW model (n=416, p=.009), attenuating to +43%–+45% when the $4B bundle or upfronts of at least $1B are excluded (p=.054–.077).
-- Matched median model: +43% for Phase 3/Marketed and +21% for Phase 1–2 relative to preclinical; direct contrast p=.44.
-- Regulatory pathway & territory asymmetry (Tab 3B): Oncology (N=409) transacts earlier (Phase 3/Marketed 11.2% vs. Non-Oncology 21.6%, p=.00001) and pays 2.5× higher Phase 1–2 upfronts ($66.5M vs. $27.0M, p=.020; Phase 2 cash ratio 11.6% ≈ Marketed 11.4%) due to Accelerated Approval pathways, while Global Rights drop 47.3%→26.2% in Phase 3+ (p<.00001; Global×Ph3+ interaction p=.0048). Within Global Rights alone (n=199), Phase 3+ strictly exceeds Phase 1–2 across all estimators (Global Marketed median $235M, ratio 31.2%).
-- Financial denominators: 784/1,255 (62.5%) omit at least one key field; 313/1,242 (25.2%) reviewed deals disclose no monetary values; 381/929 (41.0%) financially disclosed deals have no separable standalone upfront.
-- Six-cluster comparison (n=750, J=0.90): disclosed-total sample n=274, mega-deal comparison p=.113; ratio sample n=123, omnibus p=.00040 (Late Exclusive 11.5% vs. Preclinical mAb 4.7%, Holm p=.0410; vs. Preclinical Platform 2.6%, Holm p=.0017). Chart labels show overall/upfront/ratio sample sizes, including the preclinical-platform ratio sample n=9.
-- Exploratory follow-up: baseline Phase 2–3 sample n=97, 19 approvals, and 16 competing events; sHR=.31, 95% CI .11–.82, p=.019. This is an association, not a causal approval-probability reduction.
+- ADC/BsAb upfront association: +135% in the main IPW model (n=439, p=.008), attenuating to +47%–+49% when the $4B bundle or upfronts of at least $1B are excluded (p=.027–.036).
+- Regulatory pathway & territory asymmetry (Tab 3B): Oncology (N=442) transacts earlier (Phase 3/Marketed 12.0% vs. Non-Oncology 24.1%, p<.00001) and pays 2.7× higher Phase 1–2 upfronts ($66.5M vs. $25.0M, p=.010; Phase 2 cash ratio 11.6% ≈ Marketed 11.4%) due to Accelerated Approval pathways, while Global Rights drop 44.5%→21.2% in Phase 3+ (p<.00001; Global×Ph3+ interaction IPW +142.2% p=.012, IPW-WLS +189.8% p=.004). Within Global Rights alone (n=203), Phase 3+ strictly exceeds Phase 1–2 across all estimators (Global Marketed median $235M, ratio 31.2%). Excluding regional marketed deals (S3, n=391) flips unadjusted medians monotonically to Phase 1–2 $34M < Phase 3+ $45M.
+- Financial denominators: 904/1,416 (63.8%) omit at least one key field; 396/1,409 (28.1%) reviewed deals disclose no monetary values (excluding 7 unreviewed blanks); 404/1,013 (39.9%) financially disclosed deals have no separable standalone upfront.
+- Four-cluster comparison (n=792, Mean J=0.894, Min J=0.839): disclosed-total sample n=280, mega-deal comparison p=.930; ratio sample n=126, omnibus p<.0001 (Late Exclusive 10.9% vs. Preclinical Global 4.6%, Holm p=.0005; vs. Preclinical Platform 2.9%, n=10).
+- Expanded longitudinal follow-up (n=385: pilot 232 + Ph 2–3 153 with 22 primary-verified key events): Transparent upfront deals achieved significantly higher major-agency approvals (18.6% vs. 7.5% blackout, OR=2.83, Fisher p=.033) and stage advancement/approval (39.5% vs. 21.2%, p=.018), while blackout deals had 2.65× higher primary-adjusted silent attrition (31.6% vs. 14.9%, p=.032). Baseline Ph 2–3 Fine–Gray competing-risks check (n=97): sHR=.31, 95% CI .11–.82, p=.019 (observational, non-causal).
 - Public display labels use neutral descriptions of disclosure status. Market-cycle chart legends omit structure-rule codes; disclosure model names omit internal model codes. The poster identifier is excluded from the dashboard header.
 
 ## Data and interpretation
@@ -39,7 +38,7 @@ ADC: antibody–drug conjugate; AI: artificial intelligence; APAC: Asia-Pacific;
 
 ## Sources
 
-- Final English and Korean PHUSE APAC Connect 2027 poster PDFs generated on 12 December 2026 (Scenario B Wave 1 consolidation, N=1,255 drug-rights + N=401 M&A), and their saved 2021–2025 analysis tables.
+- Final English and Korean PHUSE APAC Connect 2027 poster PDFs generated on 12 December 2026 (Scenario B Wave 2 final consolidation, N=1,416 drug-rights + N=423 M&A = 1,839 deals), and their saved 2021–2025 analysis tables.
 - Public deal sources: Korea Drug Development Fund monthly archives, Fierce, KoreaBIO, company press releases, SEC EDGAR, DART, HKEX, ASX, and EU filings. Individual links are available in the dashboard explorer.
 - External context: Giglio and Micklus, *Nature Reviews Drug Discovery* (2026); EY *Firepower M&A Report 2026*; J.P. Morgan *Q4 2025 Biopharma Licensing and Venture Report*; Tang, *Nature Reviews Drug Discovery* (2025); Huang, *Nature Biotechnology* (2023); Powell and colleagues, *American Journal of Sociology* (2005).
 - Statistical interpretation: Austin and Fine, *Statistics in Medicine* (2017), and the R `survival` Fine–Gray/Cox implementation documentation. The independent calculation check confirms implementation under the study's specified inputs and event definitions.
