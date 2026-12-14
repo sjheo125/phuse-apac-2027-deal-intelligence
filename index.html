@@ -6306,7 +6306,7 @@
   </tbody>
 </table></div>
     <h3>Interactive Deal Explorer (Primary Drug-Rights Population, n=1,416)</h3>
-    <div class="note">
+    <div class="note" id="deal-id-guide">
       <span class="lang-en"><strong>Deal ID Prefix Guide:</strong> <code>M001–M100</code> = Top-100 deep-review cohort (2021–2025); <code>F*</code> = Fierce Biotech/Pharma 2021 exhaustive collection; <code>C-*</code> = KDDF monthly archive &amp; integrated ledger records; <code>PAB-*</code> = Uniform 2022–2025 SEC EDGAR Form 8-K &amp; audit expansion; <code>FC2225-*</code> / <code>GPT2225-*</code> = 2022–2025 Fierce, JP/ASX/EU IR expansion; <code>CDH-*</code> = 2022–2025 Korea DART &amp; Hong Kong HKEX primary exchange filings. Click <em>Filing ↗</em> to verify primary releases.</span>
       <span class="lang-kr"><strong>Deal ID 접두어 안내:</strong> <code>M001–M100</code> = 심층 원문 검토 상위 100건(2021–2025); <code>F*</code> = 2021년 Fierce 전수 수집 편입건; <code>C-*</code> = KDDF 월간 아카이브 및 통합 원장 수록건; <code>PAB-*</code> = 2022–2025년 SEC Form 8-K·추가 감사 보강건; <code>FC2225-*</code> / <code>GPT2225-*</code> = 2022–2025년 Fierce·일본/호주/유럽 공시 보강건; <code>CDH-*</code> = 2022–2025년 한국 DART·홍콩 HKEX 원공시 보강건. 각 행의 <em>Filing ↗</em>으로 1차 공시 원문을 바로 확인할 수 있습니다.</span>
     </div>
@@ -6420,6 +6420,11 @@ function onCompanyInput() {
   if (!v) { clearCompany(); return; }
   const exact = CO_ALL_NAMES.find(n => n.toLowerCase() === v.toLowerCase());
   selectCompany(exact || v, true);
+}
+function jumpDealIdGuide() {
+  showTab(8);
+  const el = document.getElementById('deal-id-guide');
+  if (el) el.scrollIntoView({behavior:'smooth', block:'center'});
 }
 function jumpExplorerCompany(name) {
   document.getElementById('q-search').value = name;
@@ -6571,9 +6576,13 @@ function selectCompany(name, scrollToCard=true) {
     </div>
     ${drDeals.length ? `<div class="co-tbl-wrap">
       <table class="data-table">
-        <thead><tr><th>Deal ID</th><th>Month</th><th>Role</th><th>Counterparty</th><th>Structure</th><th>Stage</th><th>Modality</th><th>Upfront</th><th>Total</th><th>Source</th></tr></thead>
+        <thead><tr><th title="Deal ID prefix identifies the primary collection source (see Tab 9 Deal ID Prefix Guide)">Deal ID</th><th>Month</th><th>Role</th><th>Counterparty</th><th>Structure</th><th>Stage</th><th>Modality</th><th>Upfront</th><th>Total</th><th>Source</th></tr></thead>
         <tbody>${drRows}</tbody>
       </table>
+    </div>
+    <div style="font-size:11.2px;color:#64748B;margin-top:6px;line-height:1.45;">
+      <span class="lang-en"><strong>Deal ID Note:</strong> Prefixes (<code>C-*</code>, <code>FC2225-*</code>, <code>CDH-*</code>, <code>M001–M100</code>, <code>PAB-*</code>, <code>GPT2225-*</code>, <code>F*</code>) trace each deal's primary source — see <button type="button" class="co-link-btn" onclick="jumpDealIdGuide()">Tab 9 Deal ID Prefix Guide ↗</button> for details.</span>
+      <span class="lang-kr"><strong>Deal ID 안내:</strong> 접두어(<code>C-*</code>, <code>FC2225-*</code>, <code>CDH-*</code>, <code>M001–M100</code>, <code>PAB-*</code>, <code>GPT2225-*</code>, <code>F*</code>)는 1차 수집 출처를 뜻합니다 — 자세한 기준은 <button type="button" class="co-link-btn" onclick="jumpDealIdGuide()">9번 탭 Deal ID 접두어 안내 ↗</button>를 참고하세요.</span>
     </div>` : ''}
     ${maSection}
   `;
