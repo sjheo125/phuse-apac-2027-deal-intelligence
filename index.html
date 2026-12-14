@@ -136,14 +136,17 @@
     font-family:inherit; font-size:13px; color:var(--slate); background:#fff; outline:none;
   }
   .co-input-row input:focus { border-color:var(--cobalt); box-shadow:0 0 0 3px rgba(29,78,216,0.14); }
-  .co-chips { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
-  .co-chips-lbl { font-size:11px; font-weight:700; color:var(--muted); margin-right:2px; }
+  .co-chips-hdr { font-size:11.2px; color:var(--muted); margin-bottom:6px; line-height:1.45; }
+  .co-chips-hdr strong { color:var(--slate); }
+  .co-chips { display:flex; flex-wrap:wrap; gap:5px; align-items:center; }
   .co-chip {
     border:1px solid var(--tint-line); background:var(--soft-blue); color:var(--cobalt-dark);
-    font-family:inherit; font-size:11.5px; font-weight:600; padding:4px 10px; border-radius:999px;
-    cursor:pointer; transition:all 0.14s ease;
+    font-family:inherit; font-size:11.3px; font-weight:600; padding:4px 9px; border-radius:999px;
+    cursor:pointer; transition:all 0.14s ease; display:inline-flex; align-items:center; gap:4px;
   }
+  .co-chip-n { font-size:10.3px; font-weight:700; color:var(--muted); font-variant-numeric:tabular-nums; }
   .co-chip:hover, .co-chip.active { background:var(--cobalt); color:#fff; border-color:var(--cobalt); }
+  .co-chip:hover .co-chip-n, .co-chip.active .co-chip-n { color:#DBEAFE; }
   .co-card {
     display:none; margin-top:14px; padding-top:14px; border-top:1px solid var(--tint-line);
     animation:fadeIn 0.2s ease;
@@ -490,9 +493,12 @@
         </button>
       </div>
     </div>
+    <div class="co-chips-hdr">
+      <span class="lang-en"><strong>Quick Pick — Top 21 by Drug-Rights Deal Volume (&ge;15 deals):</strong> Strictly data-driven single threshold (Buyer + Seller combined across N=1,416 primary deals, incl. ties; non-commercial). Type above to search any of all 1,986 companies.</span>
+      <span class="lang-kr"><strong>빠른 선택 — 권리거래 총건수 상위 21개사 (&ge;15건):</strong> 임의 선정 없이 권리거래(매수+매도 합산, N=1,416) 15건 이상 전체 기업을 동률 포함 자동 추출한 단일 기준입니다. 그 외 1,986개 전체 기업은 위 검색창에서 조회하세요.</span>
+    </div>
     <div class="co-chips">
-      <span class="co-chips-lbl"><span class="lang-en">Quick pick:</span><span class="lang-kr">빠른 선택:</span></span>
-      <button type="button" class="co-chip" data-company="Roche">Roche</button><button type="button" class="co-chip" data-company="Eli Lilly">Eli Lilly</button><button type="button" class="co-chip" data-company="Novartis">Novartis</button><button type="button" class="co-chip" data-company="Sanofi">Sanofi</button><button type="button" class="co-chip" data-company="AstraZeneca">AstraZeneca</button><button type="button" class="co-chip" data-company="Novo Nordisk">Novo Nordisk</button><button type="button" class="co-chip" data-company="GSK">GSK</button><button type="button" class="co-chip" data-company="Takeda">Takeda</button><button type="button" class="co-chip" data-company="Pfizer">Pfizer</button><button type="button" class="co-chip" data-company="Merck &amp; Co.">Merck &amp; Co.</button><button type="button" class="co-chip" data-company="Daiichi Sankyo">Daiichi Sankyo</button><button type="button" class="co-chip" data-company="Hansoh Pharmaceutical">Hansoh</button><button type="button" class="co-chip" data-company="BeOne Medicines">BeOne</button><button type="button" class="co-chip" data-company="Yuhan Corporation">Yuhan</button><button type="button" class="co-chip" data-company="Celltrion">Celltrion</button>
+      <button type="button" class="co-chip" data-company="Roche" title="Roche: 54 drug-rights deals">Roche <span class="co-chip-n">54</span></button><button type="button" class="co-chip" data-company="Eli Lilly" title="Eli Lilly: 54 drug-rights deals">Eli Lilly <span class="co-chip-n">54</span></button><button type="button" class="co-chip" data-company="Novartis" title="Novartis: 46 drug-rights deals">Novartis <span class="co-chip-n">46</span></button><button type="button" class="co-chip" data-company="Sanofi" title="Sanofi: 45 drug-rights deals">Sanofi <span class="co-chip-n">45</span></button><button type="button" class="co-chip" data-company="AstraZeneca" title="AstraZeneca: 35 drug-rights deals">AstraZeneca <span class="co-chip-n">35</span></button><button type="button" class="co-chip" data-company="GSK" title="GSK: 31 drug-rights deals">GSK <span class="co-chip-n">31</span></button><button type="button" class="co-chip" data-company="Pfizer" title="Pfizer: 31 drug-rights deals">Pfizer <span class="co-chip-n">31</span></button><button type="button" class="co-chip" data-company="Novo Nordisk" title="Novo Nordisk: 28 drug-rights deals">Novo Nordisk <span class="co-chip-n">28</span></button><button type="button" class="co-chip" data-company="Takeda" title="Takeda: 27 drug-rights deals">Takeda <span class="co-chip-n">27</span></button><button type="button" class="co-chip" data-company="AbbVie" title="AbbVie: 26 drug-rights deals">AbbVie <span class="co-chip-n">26</span></button><button type="button" class="co-chip" data-company="Bristol Myers Squibb" title="Bristol Myers Squibb: 26 drug-rights deals">BMS <span class="co-chip-n">26</span></button><button type="button" class="co-chip" data-company="Merck &amp; Co." title="Merck &amp; Co.: 26 drug-rights deals">Merck &amp; Co. <span class="co-chip-n">26</span></button><button type="button" class="co-chip" data-company="Boehringer Ingelheim" title="Boehringer Ingelheim: 24 drug-rights deals">Boehringer <span class="co-chip-n">24</span></button><button type="button" class="co-chip" data-company="Gilead Sciences" title="Gilead Sciences: 21 drug-rights deals">Gilead <span class="co-chip-n">21</span></button><button type="button" class="co-chip" data-company="Fosun Pharma" title="Fosun Pharma: 21 drug-rights deals">Fosun <span class="co-chip-n">21</span></button><button type="button" class="co-chip" data-company="Johnson &amp; Johnson" title="Johnson &amp; Johnson: 20 drug-rights deals">J&amp;J <span class="co-chip-n">20</span></button><button type="button" class="co-chip" data-company="Hansoh Pharmaceutical" title="Hansoh Pharmaceutical: 18 drug-rights deals">Hansoh <span class="co-chip-n">18</span></button><button type="button" class="co-chip" data-company="Astellas Pharma" title="Astellas Pharma: 17 drug-rights deals">Astellas <span class="co-chip-n">17</span></button><button type="button" class="co-chip" data-company="Merck KGaA" title="Merck KGaA: 15 drug-rights deals">Merck KGaA <span class="co-chip-n">15</span></button><button type="button" class="co-chip" data-company="LigaChem Biosciences" title="LigaChem Biosciences: 15 drug-rights deals">LigaChem <span class="co-chip-n">15</span></button><button type="button" class="co-chip" data-company="Harbour BioMed" title="Harbour BioMed: 15 drug-rights deals">Harbour BioMed <span class="co-chip-n">15</span></button>
     </div>
     <div class="co-card" id="co-profile-card"></div>
   </div>
@@ -6451,8 +6457,8 @@ function selectCompany(name, scrollToCard=true) {
   });
 
   document.querySelectorAll('.co-chip').forEach(b => {
-    const t = b.textContent.trim().toLowerCase();
-    b.classList.toggle('active', ql.includes(t) || t.includes(ql));
+    const dc = (b.getAttribute('data-company') || '').trim().toLowerCase();
+    b.classList.toggle('active', dc === ql);
   });
 
   const card = document.getElementById('co-profile-card');
