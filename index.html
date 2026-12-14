@@ -6486,9 +6486,9 @@ function selectCompany(name, scrollToCard=true) {
   const topPartners = topCounts(partners, 8);
 
   const pills = [];
-  if (buyDeals.length && sellDeals.length) pills.push(`<span class="co-role-pill hub">Two-Way Hub (${buyDeals.length}↓ / ${sellDeals.length}↑)</span>`);
-  else if (buyDeals.length) pills.push(`<span class="co-role-pill">Buyer / Licensor-In (${buyDeals.length})</span>`);
-  else if (sellDeals.length) pills.push(`<span class="co-role-pill">Seller / Licensor-Out (${sellDeals.length})</span>`);
+  if (buyDeals.length && sellDeals.length) pills.push(`<span class="co-role-pill hub">Two-Way Hub (${buyDeals.length} In / ${sellDeals.length} Out)</span>`);
+  else if (buyDeals.length) pills.push(`<span class="co-role-pill">Buyer / License-In (${buyDeals.length})</span>`);
+  else if (sellDeals.length) pills.push(`<span class="co-role-pill">Seller / License-Out (${sellDeals.length})</span>`);
   if (maList.length) pills.push(`<span class="co-role-pill ma">M&amp;A Context (${maBuy.length} Buy / ${maTgt.length} Target)</span>`);
 
   const modHtml = topMods.length
@@ -6504,11 +6504,10 @@ function selectCompany(name, scrollToCard=true) {
   const drRows = drDeals.map(d => {
     const isB = matchFn(d.buyer_group);
     const isS = matchFn(d.seller_group);
-    const roleTag = (isB && isS) ? 'Both' : (isB ? 'Buyer ↓' : 'Seller ↑');
+    const roleTag = (isB && isS) ? 'Both (In/Out)' : (isB ? 'Buyer (In)' : 'Seller (Out)');
     const cp = isB ? d.seller_group : d.buyer_group;
     const cpBtn = cp ? `<button type="button" class="co-link-btn" data-company="${esc(cp)}">${esc(cp)}</button>` : '—';
-    const url = (d.source_url && String(d.source_url).startsWith('http'))
-      ? `<a class="src-link" href="${esc(d.source_url)}" target="_blank" rel="noopener">Filing ↗</a>` : '—';
+    const url = renderSourceLinks(d.source_url);
     return `<tr>
       <td class="mono"><strong>${esc(d.deal_id)}</strong></td>
       <td class="mono">${esc(d.announce_month)}</td>
@@ -6533,7 +6532,7 @@ function selectCompany(name, scrollToCard=true) {
         <table class="data-table">
           <thead><tr><th>M&amp;A ID</th><th>Month</th><th>Buyer</th><th>Target</th><th>Stage</th><th>Value ($M)</th><th>Channel</th><th>Source</th></tr></thead>
           <tbody>${maList.map(m => {
-            const murl = (m.url && String(m.url).startsWith('http')) ? `<a class="src-link" href="${esc(m.url)}" target="_blank" rel="noopener">Filing ↗</a>` : '—';
+            const murl = renderSourceLinks(m.url);
             return `<tr>
               <td class="mono"><strong>${esc(m.id)}</strong></td>
               <td class="mono">${esc(m.mo)}</td>
@@ -6559,7 +6558,7 @@ function selectCompany(name, scrollToCard=true) {
       </div>
     </div>
     <div class="co-kpis">
-      <div class="co-kpi"><div class="v">${drDeals.length} <span style="font-size:12px;font-weight:600;color:#64748B;">(${buyDeals.length}↓ / ${sellDeals.length}↑)</span></div><div class="l"><span class="lang-en">Drug-Rights Deals</span><span class="lang-kr">의약품 권리거래</span></div></div>
+      <div class="co-kpi"><div class="v">${drDeals.length} <span style="font-size:12px;font-weight:600;color:#64748B;">(${buyDeals.length} In / ${sellDeals.length} Out)</span></div><div class="l"><span class="lang-en">Drug-Rights Deals</span><span class="lang-kr">의약품 권리거래</span></div></div>
       <div class="co-kpi"><div class="v">${upMed !== null ? '$' + upMed.toFixed(0) + 'M' : '—'}</div><div class="l"><span class="lang-en">Median Upfront (n=${upVals.length})</span><span class="lang-kr">선급금 중앙값 (n=${upVals.length})</span></div></div>
       <div class="co-kpi"><div class="v">${drDeals.length ? upDiscPct.toFixed(0) + '%' : '—'}</div><div class="l"><span class="lang-en">Upfront Disclosed (Avg 32%)</span><span class="lang-kr">선급금 공개율 (전체 32%)</span></div></div>
       <div class="co-kpi"><div class="v">${totSumB >= 1 ? '$' + totSumB.toFixed(1) + 'B' : (totSumB > 0 ? '$' + (totSumB*1000).toFixed(0) + 'M' : '—')}</div><div class="l"><span class="lang-en">Potential Total (n=${totVals.length})</span><span class="lang-kr">잠재 총계약액 (n=${totVals.length})</span></div></div>
@@ -6619,6 +6618,28 @@ function resetFilters() {
 function esc(s) {
   return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
+function renderSourceLinks(rawUrl) {
+  const s = String(rawUrl || '');
+  const matches = s.match(/https?:\/\/[^\s;,|<>'"`]+/g) || [];
+  const seen = new Set();
+  const urls = [];
+  matches.forEach(u => {
+    const clean = u.replace(/[).,;]+$/, '');
+    if (clean && !seen.has(clean)) { seen.add(clean); urls.push(clean); }
+  });
+  if (!urls.length) return '—';
+  urls.sort((a, b) => {
+    const aGen = /\/(news|press-releases|media)\/?$/i.test(a) ? 1 : 0;
+    const bGen = /\/(news|press-releases|media)\/?$/i.test(b) ? 1 : 0;
+    return aGen - bGen;
+  });
+  return urls.slice(0, 3).map((u, idx) => {
+    let host = '';
+    try { host = new URL(u).hostname.replace(/^www\./, ''); } catch(e) {}
+    const lbl = urls.length === 1 ? 'Filing ↗' : `Filing ${idx + 1} ↗`;
+    return `<a class="src-link" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(host)}">${lbl}</a>`;
+  }).join(' · ');
+}
 function renderExplorer() {
   const q = (document.getElementById('q-search').value || '').toLowerCase();
   const yr = document.getElementById('q-year').value;
@@ -6639,8 +6660,7 @@ function renderExplorer() {
   document.getElementById('q-count').textContent = `Showing ${Math.min(filtered.length, 100)} of ${filtered.length} deals`;
   const tbody = document.getElementById('exp-body');
   tbody.innerHTML = filtered.slice(0, 100).map(d => {
-    const url = (d.source_url && String(d.source_url).startsWith('http'))
-      ? `<a class="src-link" href="${esc(d.source_url)}" target="_blank" rel="noopener">Filing ↗</a>` : '—';
+    const url = renderSourceLinks(d.source_url);
     const rlbl = RULE_LABELS[d.structure_rule_id] || d.structure_rule_id;
     const bBtn = d.buyer_group ? `<button type="button" class="co-link-btn" data-company="${esc(d.buyer_group)}">${esc(d.buyer_group)}</button>` : '—';
     const sBtn = d.seller_group ? `<button type="button" class="co-link-btn" data-company="${esc(d.seller_group)}">${esc(d.seller_group)}</button>` : '—';
