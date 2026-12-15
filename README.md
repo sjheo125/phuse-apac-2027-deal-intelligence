@@ -13,11 +13,11 @@ The 2021–2025 study separates **1,416 drug-rights deals** from **423 whole-com
 3. Clinical stage, upfront valuation, regulatory pathway & territory asymmetry (3B, incl. S0–S4 & Task 4 PoC), contract-structure tree, and selection-bias checks.
 4. APAC signals with explicit origin, headquarters, and broad-link denominators; China includes Hong Kong SAR and Macao SAR.
 5. Modality frequency and exploratory adoption diffusion.
-6. Three buyer technology groups (n=46), separate exploratory buyer behavioral personas, four non-price deal clusters (n=792, J=0.894), and IPW sensitivities.
-7. Financial disclosure patterns, buyer reporting differences, and expanded longitudinal follow-up (n=385).
-8. Separate whole-company M&A analysis (N=423 buyouts, $662.0B disclosed), 4-stage breakdown vs. licensing (n=143 stage-reported), channel-stratified medians, and Top-16 Buy vs. Partner matrix.
+6. Interactive clickable buyer technology groups (n=46), two-sided brokerage & HITS hub shift, buyer behavioral personas (PCA + heatmap), four non-price deal clusters (n=792, J=0.894), and IPW sensitivities.
+7. Separate whole-company M&A analysis (N=423 buyouts, $662.0B disclosed), 4-stage breakdown vs. licensing (n=143 stage-reported), channel-stratified medians, and Top-16 Buy vs. Partner matrix.
+8. Financial disclosure patterns, buyer reporting differences, and expanded longitudinal follow-up (n=385).
 9. Audit benchmarks and the searchable 1,416-deal explorer with Deal ID prefix guide (incl. `CDH-*` DART/HKEX filings) and primary filing links.
-10. Pre-locked 2026 forecast targets (volume and % change vs. 2025); the future validation cohort remains strictly isolated.
+10. Interactive Company Lookup across all 1,990 parent-standardized companies (drug-rights + M&A combined), with objective Top-21 (`≥15` drug-rights deals) quick picks and direct filing links.
 
 ## Alignment with the final poster
 
