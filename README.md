@@ -17,7 +17,7 @@ The 2021–2025 study separates **1,413 drug-rights deals** from **416 whole-com
 7. Separate whole-company M&A analysis (N=416 buyouts, $647.3B disclosed), 4-stage breakdown vs. licensing (n=140 stage-reported), channel-stratified medians, and Top-16 Buy vs. Partner matrix.
 8. Financial disclosure patterns, buyer reporting differences, and expanded longitudinal follow-up (n=385).
 9. Audit benchmarks and the searchable 1,413-deal explorer with Deal ID prefix guide (incl. `CDH-*` DART/HKEX filings) and primary filing links.
-10. Interactive Company Lookup across all 1,854 parent-standardized companies (drug-rights + M&A combined), with objective Top-21 (`≥15` drug-rights Buyer+Seller role appearances) quick picks and direct filing links.
+10. Interactive Company Lookup across all 1,854 parent-standardized companies (drug-rights + M&A combined), with objective Top-22 (`≥15` drug-rights Buyer+Seller role appearances) quick picks and direct filing links.
 
 ## Alignment with the final poster
 
